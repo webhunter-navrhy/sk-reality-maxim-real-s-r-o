@@ -1,0 +1,20 @@
+# 2- izbový byt v projekte Bory
+
+> Ponúkame na predaj 2-izbový byt v novostavbe v lokalite Bory Bývanie na ulici Tomislava P. Kolakoviča v Bratislave. Byt sa nachádza na 2. poschodí z 5 v bytovom dome s výťahom. Je orientovaný na západ a predáva sa kompletne zariadený.
+
+## Fakta
+- Typ: byt
+- Druh nabídky: predaj
+- Dispozice: 2-izbový
+- Plocha: 48.89 m²
+- Podlaží: 2
+- Stav: úplne prerobený
+- Lokalita: Devínska Nová Ves, Bratislava
+- Cena: 265 000 €
+
+## Kontakt
+- Makléř: Katarína Uhrínková
+- Telefon: +421915831158
+- E-mail: asistent@maximreal.sk
+- Kancelář: Maxim Real s.r.o.
+- Web kanceláře: https://maximreal.sk/
